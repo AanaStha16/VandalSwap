@@ -32,22 +32,6 @@ The application uses HTML, CSS, JavaScript, PHP, and MySQL to provide user authe
 | XAMPP | Local Apache and MySQL server |
 | Visual Studio Code | Code development |
 
-## Project Files
-
-```text
-VandalSwap/
-├── index.php
-├── register.php
-├── marketplace.php
-├── add.php
-├── update.php
-├── delete.php
-├── logout.php
-├── db.php
-├── database.sql
-├── style.css
-└── script.js
-```
 
 ## How to Run the Project
 
