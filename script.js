@@ -44,3 +44,15 @@ if (searchInput && categoryFilter) {
 
     filterProducts();
 }
+
+function togglePassword(inputId, button) {
+    const input = document.getElementById(inputId);
+
+    if (input.type === "password") {
+        input.type = "text";
+        button.textContent = "Hide Password";
+    } else {
+        input.type = "password";
+        button.textContent = "Show Password";
+    }
+}

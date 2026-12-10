@@ -78,6 +78,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <label for="password">Password</label>
         <input type="password" id="password" name="password" required>
 
+        <button type="button" class="toggle-password"
+                onclick="togglePassword('password', this)">
+            Show Password
+        </button>
+
         <button type="submit">Login</button>
 
     </form>
@@ -88,6 +93,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </p>
 
 </div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
